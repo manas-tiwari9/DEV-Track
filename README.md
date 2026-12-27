@@ -102,8 +102,8 @@ devtrack-mern/
 
 ### 1. Clone the Repository
 ```bash
-git clone <your-public-github-repo-url>
-cd devtrack-mern
+git https://github.com/manas-tiwari9/DEV-Track
+cd dev-track
 ```
 
 ### 2. Backend Setup
